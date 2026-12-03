@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "SkyCat Companion",
+  "version": "1.0",
+  "description": "Customizable multi-language cat browser companion for casual chat, instant web search in any language, and custom pixel skins.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SkyCat Companion"
+  }
+}
